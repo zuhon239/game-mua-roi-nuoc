@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Múa Rối Nước - Hành Trình Nghệ Thuật</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/6.5.2/pixi.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.18.0/matter.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+</head>
+<body>
+    <div class="campaign-container">
+        <header class="game-header">
+            <h1>Hành Trình Múa Rối Nước</h1>
+            <p class="subtitle">Khám phá nghệ thuật truyền thống Việt Nam</p>
+        </header>
+
+        <main class="chapters-wrapper">
+            <div class="chapter-path">
+                <div class="chapter-card" data-chapter="1">
+                    <div class="chapter-icon">
+                        <img src="assets/teu-icon.png" alt="Chú Tễu">
+                    </div>
+                    <div class="chapter-info">
+                        <h2>Chương 1: Làm Quen</h2>
+                        <p>Bước đầu làm quen với nghệ thuật múa rối nước</p>
+                        <div class="chapter-difficulty">
+                            <span class="difficulty-star active"></span>
+                            <span class="difficulty-star"></span>
+                            <span class="difficulty-star"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chapter-card locked" data-chapter="2">
+                    <div class="chapter-icon">
+                        <img src="assets/festival-icon.png" alt="Lễ Hội">
+                    </div>
+                    <div class="chapter-info">
+                        <h2>Chương 2: Lễ Hội</h2>
+                        <p>Trình diễn trong lễ hội làng</p>
+                        <div class="chapter-difficulty">
+                            <span class="difficulty-star active"></span>
+                            <span class="difficulty-star active"></span>
+                            <span class="difficulty-star"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chapter-card locked" data-chapter="3">
+                    <div class="chapter-icon">
+                        <img src="assets/dragon-icon.png" alt="Rồng">
+                    </div>
+                    <div class="chapter-info">
+                        <h2>Chương 3: Thử Thách Cuối</h2>
+                        <p>Màn trình diễn rồng phun nước</p>
+                        <div class="chapter-difficulty">
+                            <span class="difficulty-star active"></span>
+                            <span class="difficulty-star active"></span>
+                            <span class="difficulty-star active"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="supabase.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

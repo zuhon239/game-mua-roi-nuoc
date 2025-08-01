@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Múa Rối Nước - Gameplay</title>
+    <link rel="stylesheet" href="game-styles.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <div class="water-stage">
+            <div class="ripple-effect"></div>
+            <div class="puppet-container">
+                <div class="puppet"></div>
+            </div>
+        </div>
+
+        <div class="game-ui">
+            <div class="npc-dialogue">
+                <div class="npc-avatar"></div>
+                <div class="dialogue-text">
+                    "Hãy thực hiện động tác theo tổ hợp phím..."
+                </div>
+            </div>
+
+            <div class="key-sequence">
+                <div class="sequence-display"></div>
+                <div class="puppet-model-space"></div>
+                <div class="key-container">
+                    <div class="key-row">
+                        <div class="key" data-key="W">W</div>
+                    </div>
+                    <div class="key-row">
+                        <div class="key" data-key="A">A</div>
+                        <div class="key" data-key="S">S</div>
+                        <div class="key" data-key="D">D</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feedback-message"></div>
+        </div>
+
+        <div class="control-hints">
+            <div class="hint">
+                <span class="key-hint">W</span> - Vẫy tay lên
+            </div>
+            <div class="hint">
+                <span class="key-hint">A</span> - Xoay trái
+            </div>
+            <div class="hint">
+                <span class="key-hint">S</span> - Cúi đầu
+            </div>
+            <div class="hint">
+                <span class="key-hint">D</span> - Xoay phải
+            </div>
+        </div>
+    </div>
+    <script src="chapterData.js"></script>
+    <script src="keyHandler.js"></script>
+    <script src="gameLogic.js"></script>
+</body>
+</html>
